@@ -1,0 +1,38 @@
+.select-input {
+    width: 20rem;
+    margin-left: auto;
+}
+
+.services_group_names {
+    display: flex;
+    flex-direction: column;
+}
+
+.font-medium {
+    font-size: 1.2rem;
+}
+
+.service-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.service-right {
+    margin-right: 3rem;
+}
+
+.service-switch {
+    width: 20rem;
+    margin-left: auto;
+}
+
+@media (max-width:950px) {
+    .input-card.d-flex {
+        flex-direction: column;
+    }
+
+    .flex-col {
+        flex-direction: column;
+    }
+}

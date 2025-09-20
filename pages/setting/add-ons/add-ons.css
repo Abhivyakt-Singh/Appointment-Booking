@@ -1,0 +1,111 @@
+.client-list {
+  justify-content: space-between;
+}
+
+.price {
+  font-size: var(--font-size-medium);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+.client-list-item {
+  margin-bottom: 1.4rem;
+  border-radius: 10px;
+}
+
+.client-list-container {
+  padding: 0.8rem;
+}
+
+.add-on-time {
+  padding: 10px 0 5px 0;
+  font-size: var(--font-size-small);
+}
+
+.add-on-price {
+  font-size: var(--font-size-x-large);
+  color: var(--text-color);
+  font-weight: var(--font-weight-semibold);
+}
+
+.edit-btn {
+  border: 0.1rem solid #002478;
+  border-radius: 0.4rem;
+  color: var(--primary-color);
+  font-weight: 400;
+  font-size: var(--font-size-x-small);
+  cursor: pointer;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  box-shadow: none;
+  bottom: 0;
+  left: 0;
+  top: auto;
+  margin-left: 2rem;
+  bottom: 0.5rem;
+  margin-right: 2rem;
+  right: 0;
+}
+
+.client-list {
+  padding-right: 1rem;
+}
+
+.table-inner {
+  height: calc(100vh - 24rem);
+  padding: 1rem 0;
+}
+
+.arrow_icon {
+  display: none;
+}
+
+.top {
+  padding: 1rem;
+}
+
+.title__text {
+  color: var(--primary-color);
+  font-size: var(--font-size-medium);
+  font-weight: var(--font-weight-bold);
+}
+
+.card-title-subText {
+  font-weight: var(--font-weight-semibold);
+  color: var(--primary-color);
+  font-size: var(--font-size-large);
+  margin-left: 1rem;
+}
+
+.paddingLeft {
+  padding-left: 6rem;
+}
+
+@media (max-width: 950px) {
+  .arrow_icon {
+    display: block;
+  }
+
+  .price-container {
+    display: flex;
+    align-items: center;
+    column-gap: 1rem;
+  }
+
+  .fab-icon {
+    bottom: 3rem !important;
+    right: 2rem !important;
+  }
+
+  .paddingLeft {
+    padding-left: 0 !important;
+  }
+
+  .info-left p {
+    width: 100%;
+  }
+
+  .add-on-price {
+    font-size: var(--font-size-large);
+  }
+}

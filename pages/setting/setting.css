@@ -1,0 +1,160 @@
+.setting-container {
+  width: 23%;
+  margin-bottom: 1.5rem;
+  border-radius: 0.625rem;
+  padding: 14px 10px 10px 6px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  transition: 0.3s;
+  background-color: var(--card-background-color) !important;
+}
+
+.setting-container:hover {
+  box-shadow: 0 0 11px rgba(33, 33, 33, 0.2);
+}
+
+.setting-card-container {
+  height: 90vh !important;
+}
+
+.setting-container h2 {
+  color: #002478;
+  margin-top: 0.4rem;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+  font-size: 1.6rem;
+  margin-left: 0.4rem;
+}
+
+.setting-container p {
+  color: #566a7f;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.settings_options_row {
+  height: 13.5rem;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.settings_options_row:hover {
+  background-color: #eef3ff !important;
+}
+
+.icon {
+  width: 3rem;
+  margin-left: 0.4rem;
+}
+
+.setting {
+  padding: 1rem 2.25rem 2.25rem 2.25rem;
+  border-radius: 0.625rem;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 1rem 1rem 0 1rem;
+  column-gap: 2rem;
+  height: 85vh;
+}
+
+.setting-container i,
+.setting-user {
+  display: none;
+}
+
+.card-container {
+  overflow-y: auto;
+}
+
+.hide-desktop {
+  display: none;
+}
+
+@media (max-width: 950px) {
+  .setting {
+    box-shadow: none;
+    padding: 0.2rem;
+    margin-top: 0;
+    padding-bottom: 3rem;
+  }
+
+  .setting-container {
+    width: 100%;
+  }
+
+  .setting-container a {
+    display: flex;
+    align-items: center;
+  }
+
+  .setting-container i {
+    display: block;
+    color: #002478;
+  }
+
+  .setting-container h2 {
+    margin-left: 0;
+    padding-left: 1.5rem;
+    margin-bottom: 0;
+    font-size: var(--font-size-small);
+    margin-top: 0;
+  }
+
+  .setting-container p {
+    display: none;
+  }
+
+  .icon {
+    width: 1.8rem;
+  }
+
+  .setting-container a div {
+    flex: 1;
+    display: flex;
+  }
+
+  .setting-user {
+    height: 10rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--blue-font);
+    padding: 0.625rem 1.25rem;
+    width: 100%;
+  }
+
+  .setting-user h2,
+  .setting-user p {
+    color: var(--white);
+  }
+
+  .user_icon {
+    display: flex;
+    align-items: center;
+  }
+
+  .user_icon img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    margin-right: 1.625rem;
+  }
+
+  .hide-desktop {
+    display: block;
+  }
+
+  .logout h2 {
+    color: var(--red);
+  }
+
+  .logout-box {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .ForMobile__ {
+    height: calc(100vh - 13rem) !important;
+    padding-top: 1rem;
+  }
+}

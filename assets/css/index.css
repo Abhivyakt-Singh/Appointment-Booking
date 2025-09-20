@@ -1,0 +1,250 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap");
+@import url("https://use.fontawesome.com/releases/v5.0.13/css/all.css");
+
+body {
+  overscroll-behavior-y: none;
+  background-color: var(--background-color);
+}
+
+:root {
+  --font-size-vsmall: 1rem;
+  --font-size-small: 1.2rem;
+  --font-size-medium: 1.4rem;
+  --font-size-x-medium: 1.5rem;
+  --font-size-large: 1.6rem;
+  --font-size-semi-large: 1.8rem;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 600;
+  --font-weight-semibold: 700;
+  --font-weight-x-bold: 800;
+
+  /* Additional Font Sizes */
+  --font-size-x-small: 1rem;
+  --font-size-xx-small: 1.1rem;
+  --font-size-xxx-small: 1.3rem;
+  --font-size-x-large: 2rem;
+
+  --spacing-unit: 0.8rem;
+
+  --margin-small: var(--spacing-unit);
+  --margin-medium: calc(var(--spacing-unit) * 2);
+  --margin-large: calc(var(--spacing-unit) * 3);
+
+  --padding-small: var(--spacing-unit);
+  --padding-medium: calc(var(--spacing-unit) * 2);
+  --padding-large: calc(var(--spacing-unit) * 3);
+
+  /* Media Queries */
+  --tablet-breakpoint: 950px;
+  --desktop-breakpoint: 1024px;
+
+  /* Colors */
+  --primary-color: #002478;
+  --black-text-color: #444053;
+  --text-color: #566a7f;
+  --font-global: "Roboto", sans-serif;
+  --heightlighted-color: linear-gradient(0deg, #002478, #002478),
+    linear-gradient(0deg, #eef3ff, #eef3ff);
+  --card-background-color: #fff;
+  --pink-color: #d450bc;
+  --background-color: #fafbff;
+  --border-color: #ccc;
+  --link-text-color: #004cff;
+  --text-white-color: #fff;
+  --font-color: #566a7f;
+  --border-color: #e2e2ea;
+  --gray-border-color: #e2e2ea;
+  --pink-border: #ff9ad5;
+  --blue-font: #002478;
+  --green-border: #82c43c;
+  --green: #47c43c;
+  --green-bg: #c8ffc3;
+  --white: #fff;
+  --red: #fc5a5a;
+  --red-font: #ff0000;
+  --red-bg: #fdd0d0;
+  --yellow-font: #f3bf05;
+  --yellow-bg: #ecffd8;
+  --grey: #e2e2ea;
+  --shadow: 0px 1px 4px 0px rgba(0, 0, 0, 0.25);
+  --calendar-header-shadow: 0px 1px 1px 0px rgba(0, 0, 0, 0.25);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  display: none !important;
+}
+
+body {
+  -ms-overflow-style: none !important;
+  /* IE and Edge */
+  scrollbar-width: none !important;
+  /* Firefox */
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a0a0a0;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  background-color: transparent;
+}
+
+.v-window__container {
+  height: 100% !important;
+}
+
+html {
+  font-size: 10px;
+  font-family: var(--font-global);
+}
+
+.font-size-sm {
+  font-size: clamp(var(--font-size-x-small), 2.5vw, var(--font-size-small));
+}
+
+.font-size-md {
+  font-size: clamp(var(--font-size-small), 2.5vw, var(--font-size-medium));
+}
+
+.font-size-lg {
+  font-size: clamp(var(--font-size-medium), 2.5vw, var(--font-size-large));
+}
+
+.card-bg-color {
+  background-color: var(--card-background-color);
+}
+
+.bg-color {
+  background-color: var(--background-color);
+}
+
+.font-size-small {
+  font-size: var(--font-size-small);
+}
+
+.card-container {
+  display: flex;
+  -moz-column-gap: 1rem;
+  column-gap: 1rem;
+  max-width: 90rem;
+  margin: 0 auto;
+  height: 90vh;
+}
+
+.card-main {
+  flex: 1;
+  max-width: 90rem;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.blue-font {
+  color: var(--blue-font);
+}
+
+.black-font {
+  color: var(--black-text-color);
+}
+
+.font-color {
+  color: var(--font-color);
+}
+
+.font-medium {
+  font-size: var(--font-size-small);
+}
+
+.font-x-medium {
+  font-size: var(--font-size-medium);
+}
+
+.d-flex {
+  display: flex;
+}
+
+.ai {
+  align-items: center;
+}
+
+.jc-c {
+  justify-content: center;
+}
+
+.jc-sb {
+  justify-content: space-between;
+}
+
+.ph-1 {
+  padding: 0 1rem;
+}
+
+.h-4 {
+  height: 10rem !important;
+}
+
+.pv-1 {
+  padding: 1rem;
+}
+
+.jc-fe {
+  justify-content: flex-end !important;
+}
+
+.cal__loading__gl {
+  position: fixed;
+  z-index: 99;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgb(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+@media (max-width: 950px) {
+  html {
+    font-size: 12.5px !important;
+    -webkit-touch-callout: none;
+    /* iOS Safari */
+    -webkit-user-select: none;
+    /* Safari */
+    -khtml-user-select: none;
+    /* Konqueror HTML */
+    -moz-user-select: none;
+    /* Old versions of Firefox */
+    -ms-user-select: none;
+    /* Internet Explorer/Edge */
+    user-select: none;
+    /* Non-prefixed version, currently*/
+  }
+}
+
+.v-selection-control {
+  opacity: 1 !important;
+}

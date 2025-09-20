@@ -1,0 +1,121 @@
+.working-hour-container {
+  background-color: #fff;
+  height: calc(100% - 3.5rem);
+  overflow-y: scroll;
+  overflow-x: hidden;
+  width: calc(100vw - 7rem);
+}
+
+.vertical-scroll {
+  overflow-x: scroll;
+}
+
+.working-hour-card {
+  min-width: 15rem;
+  background-color: #002478;
+  flex: 1;
+  height: 15vh;
+  border-radius: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 1rem;
+  position: relative;
+  margin-bottom: 0.5rem;
+  position: sticky;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border: 0.1rem solid #e2e2ea;
+}
+
+.working-hour-name {
+  color: #fff;
+  font-size: 1.2rem;
+}
+
+.working-hour-time {
+  color: #fff;
+  font-size: 1rem;
+}
+
+.pencil-icon- {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+}
+
+.time-card-container {
+  display: flex;
+  flex: 1;
+}
+
+.horizontal-container {
+  display: flex;
+  align-items: center;
+}
+
+.horizontal-item-container {
+  display: flex;
+  align-items: center;
+}
+
+.time-container {
+  display: flex;
+  align-items: center;
+}
+
+.time-card- {
+  background-color: #fff;
+  margin-right: 0.5rem;
+  min-width: 15rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.sticky-pos {
+  position: sticky;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.time-card- h4 {
+  color: #566a7f;
+}
+
+@media (max-width: 950px) {
+  .working-hour-container {
+    width: 100vw;
+    height: 100vh;
+  }
+
+  .working-hour-card {
+    padding: 0.5rem;
+    min-width: 8rem;
+  }
+
+  .working-hour-name {
+    color: #fff;
+    font-size: 1rem;
+  }
+
+  .working-hour-time {
+    color: #fff;
+    font-size: 0.8rem;
+  }
+
+  .time-card- {
+    background-color: #fff;
+    margin-right: 0.5rem;
+    min-width: 8rem;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

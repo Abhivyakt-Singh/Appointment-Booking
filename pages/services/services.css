@@ -1,0 +1,81 @@
+.client-list-item {
+  box-shadow: none;
+  padding: 1rem;
+  margin: 0;
+}
+
+.main-head {
+  padding: 10px 0 10px 10px;
+}
+
+.table-container {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.resource-table tbody tr td:nth-child(3) {
+  color: var(--font-color);
+  font-size: var(--font-size-x-small);
+  font-weight: normal;
+}
+
+.resource-table tbody tr td:nth-child(4) {
+  color: var(--blue-font);
+  font-size: var(--font-size-xx-small);
+  font-weight: var(--font-weight-semibold);
+}
+
+.table-inner {
+  height: calc(100vh - 14rem);
+  overflow: scroll;
+}
+
+.service {
+  font-size: var(--font-size-x-small);
+  display: flex;
+  align-items: center;
+  color: var(--font-color);
+}
+
+.dropdown .v-card {
+  position: absolute;
+  bottom: 10rem;
+  right: 7rem;
+  border-radius: 0.625rem;
+  z-index: 101;
+}
+
+.dropdown .v-list a {
+  padding: 0.2rem 2rem;
+  color: var(--blue-font);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-xx-small);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 14rem;
+}
+
+.dropdown .v-list img {
+  margin-right: 1rem;
+}
+
+.card-title-text {
+  font-size: var(--font-size-semi-large);
+}
+
+.tax {
+  font-size: var(--font-size-small);
+  font-weight: var(--font-weight-medium);
+  color: var(--primary-color);
+}
+
+.client-list-container {
+  height: calc(100vh - 18rem);
+}
+
+@media (max-width: 950px) {
+  .mmt-1 {
+    margin-top: 1rem;
+  }
+}

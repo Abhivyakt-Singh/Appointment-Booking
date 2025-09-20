@@ -1,0 +1,99 @@
+.switch-container :deep(.v-switch .v-label) {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.visible-none {
+    visibility: hidden;
+}
+
+.switch-container .flex-grow-1 {
+    width: 50%;
+}
+
+.switch-container {
+    column-gap: 4rem;
+}
+
+.blue-color {
+    color: #155BFF;
+    font-size: 1.2rem;
+}
+
+.sidebar-card-main {
+    height: 88vh;
+}
+
+.manage-product {
+    list-style: none;
+    margin-top: 2rem;
+}
+
+.manage-product li {
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    cursor: pointer;
+}
+
+.switch-data h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.switch-data p {
+    font-size: 1.2rem;
+}
+
+.add-category-sidebar:before {
+    display: none;
+}
+
+.delete-btn {
+    width: 100%;
+    border: 1px solid var(--red-font);
+    color: var(--red-font);
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.height-100 {
+    height: 100%;
+}
+
+:deep(.v-select__selection-text) {
+    font-size: 1.2rem;
+}
+
+@media(max-width:950px) {
+    .card-container {
+        margin-top: 5rem;
+    }
+
+    .header-container {
+        position: fixed;
+    }
+
+    .switch-container {
+        display: block !important;
+    }
+
+    .switch-container .flex-grow-1 {
+        width: 100%;
+    }
+
+    .side-bar-container {
+        position: fixed;
+        width: 100%;
+        z-index: 120;
+    }
+
+    .add-category-sidebar .sidebar-card-main {
+        height: 76vh;
+    }
+}

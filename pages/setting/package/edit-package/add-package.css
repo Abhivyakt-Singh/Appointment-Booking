@@ -1,0 +1,82 @@
+.service-btn {
+    background-color: rgb(255, 255, 255);
+    box-shadow: none;
+    border: 1px solid var(--font-color);
+    width: 24px;
+    height: 24px;
+    margin-right: 0.5rem;
+}
+
+.border-divider {
+    border-top: 1px solid var(--font-color);
+    border-bottom: 1px solid var(--font-color);
+    padding: 1rem 0;
+    margin-top: 1rem;
+}
+
+.border-divider span {
+    color: var(--blue-font);
+    font-weight: 500;
+}
+
+.package-table table {
+    border-spacing: 5px;
+}
+
+.total_price {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.total_price span {
+    font-weight: 700;
+}
+
+.v-label {
+    opacity: 1;
+}
+
+.header-btn-container .btn-border {
+    display: none;
+}
+
+.save-btn {
+    background-color: var(--blue-font);
+    position: fixed;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    display: none;
+}
+
+.save-btn .btn-contained-text {
+    color: var(--white);
+}
+
+@media (max-width:950px) {
+    .input-container {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .table-responsive {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        -ms-overflow-style: -ms-autohiding-scrollbar;
+    }
+
+    .save-btn {
+        display: block;
+    }
+
+    .input-card.d-flex {
+        flex-direction: column;
+    }
+
+    .v-selection-control-group {
+        flex-direction: row;
+        margin: 1rem 0;
+    }
+}

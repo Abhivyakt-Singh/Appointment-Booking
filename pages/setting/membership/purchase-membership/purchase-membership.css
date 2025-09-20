@@ -1,0 +1,112 @@
+.status span {
+  color: var(--green);
+  display: inline-block;
+  border-right: 1px solid;
+  padding-right: 0.8rem;
+  margin-right: 0.8rem;
+}
+
+.service_btn {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: auto;
+  bottom: 1rem;
+}
+
+.service_btn .v-btn {
+  box-shadow: none;
+  border: 1px solid var(--blue-font);
+  width: 3rem;
+  height: 3rem;
+}
+
+.service_btn span {
+  color: var(--blue-font);
+  font-size: var(--font-size-xxx-small);
+  margin-left: 0.5rem;
+}
+
+.v-slide-group__content {
+  justify-content: center !important;
+}
+
+.package-detail {
+  box-shadow: none;
+  margin: 0;
+  padding: 0;
+}
+
+.package-member {
+  box-shadow: var(--shadow);
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 0.625rem;
+}
+
+.package-detail div {
+  width: 25%;
+}
+
+.sidebar-card-main {
+  height: 100vh;
+  overflow-y: scroll;
+  padding: 0 1.2rem;
+}
+
+.select-service-btn-container {
+  background-color: var(--card-background-color);
+  border-top: 0.1rem solid var(--blue-font);
+  bottom: 0;
+  display: flex;
+  padding: 0.8rem 1.2rem;
+  position: absolute;
+  right: 0;
+  left: 0;
+  z-index: 111;
+}
+
+.status {
+  font-size: var(--font-size-small);
+}
+
+.select-service-btn p {
+  color: var(--text-white-color);
+  font-size: 1rem;
+}
+
+.select-service-btn {
+  flex: 1;
+}
+
+.radio_label {
+  color: var(--blue-font);
+  font-size: var(--font-size-small);
+}
+
+.side-bar-container .v-card {
+  border-radius: 0;
+  height: 100vh;
+}
+
+.box-icon {
+  right: 1px;
+  width: 133px;
+}
+
+@media (max-width: 950px) {
+  .side-bar-container {
+    width: 100%;
+    z-index: 115;
+    position: fixed;
+  }
+
+  .select-service-btn-container {
+    position: fixed;
+  }
+
+  .sidebar-card-main {
+    height: 100vh;
+    padding-bottom: 4rem;
+  }
+}

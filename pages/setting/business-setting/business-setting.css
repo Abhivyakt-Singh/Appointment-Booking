@@ -1,0 +1,90 @@
+.setting-container {
+  width: 100%;
+  padding: 1rem;
+}
+
+.setting-container i {
+  display: block;
+}
+
+.setting-container a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.setting-container a>div {
+  display: flex;
+  align-items: center;
+}
+
+.setting-container h2 {
+  margin-bottom: 0;
+}
+
+.setting-container img {
+  margin-right: 2rem;
+}
+
+.title {
+  margin-bottom: 6.25rem;
+  color: var(--blue-font);
+}
+
+.business-setting {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  padding: 0.2rem;
+}
+
+.business-setting .setting-container {
+  margin-bottom: 2.5rem;
+  background-color: var(--card-background-color) !important;
+  cursor: pointer;
+}
+
+.setting-container i {
+  font-size: 1rem;
+}
+
+.close-icon {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+}
+
+.info-left {
+  cursor: default !important;
+}
+
+@media (max-width: 950px) {
+  .business-setting {
+    right: 1rem;
+    left: 0;
+    width: auto;
+    top: 6% !important;
+    transform: translateY(-7%) !important;
+  }
+
+  .setting-container p {
+    display: block;
+  }
+
+  .setting-container h2 {
+    margin-left: 0;
+  }
+
+  .icon {
+    width: 2.563rem;
+  }
+
+  .list-name {
+    display: block;
+  }
+
+  .title {
+    display: none;
+  }
+}

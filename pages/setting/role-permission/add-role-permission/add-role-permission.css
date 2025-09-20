@@ -1,0 +1,47 @@
+.btn-containined {
+  background-color: var(--blue-font);
+  font-weight: 500;
+  font-size: 1.2rem;
+  color: #fff;
+  width: 100%;
+}
+
+.Save {
+  padding: 1rem;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+.hide-desktop {
+  display: none;
+}
+
+.v-label {
+  opacity: 1;
+}
+
+.sub__text {
+  color: #566a7f;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+@media (max-width: 950px) {
+  .selction {
+    display: block;
+    margin: 0rem 0 2rem 1rem;
+  }
+
+  .input-card {
+    margin: 1rem;
+  }
+
+  .hide-desktop {
+    display: block;
+  }
+
+  .card-container {
+    height: 84vh;
+  }
+}

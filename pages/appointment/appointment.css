@@ -1,0 +1,349 @@
+.appointment {
+  box-shadow: var(--shadow);
+  border-radius: 1rem;
+  margin: 0 5rem !important;
+  background-color: var(--card-background-color);
+  overflow-y: scroll !important;
+  height: 88vh;
+}
+
+.filter .search-container {
+  width: 28rem;
+}
+
+.btn-border {
+  color: var(--blue-font);
+  border: 1px solid var(--blue-font);
+  font-weight: bold;
+  margin-right: 0px !important;
+}
+
+.green {
+  color: var(--green);
+  font-weight: bold;
+  background: var(--green-bg);
+  padding: 0.5rem 1rem;
+  border-radius: 3.2rem;
+}
+
+.blue {
+  color: var(--yellow-font);
+  font-weight: bold;
+  background: var(--yellow-bg);
+  padding: 0.5rem 1rem;
+  border-radius: 3.2rem;
+}
+
+.red {
+  color: var(--red-font);
+  font-weight: bold;
+  background: var(--red-bg);
+  padding: 0.5rem 1rem;
+  border-radius: 3.2rem;
+}
+
+.yellow {
+  color: var(--text-color);
+  font-weight: bold;
+  background: #cfd8e2;
+  padding: 0.5rem 1rem;
+  border-radius: 3.2rem;
+}
+
+.textbox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ababab;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border-radius: 0.4rem;
+  color: var(--font-color);
+}
+
+.location_textbox {
+  padding: 1rem 1rem;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.pb_5 {
+  padding-bottom: 5rem;
+}
+
+.sidebar-header {
+  padding: 2rem 0.8rem 1rem;
+}
+
+.red-border {
+  border: 1px solid var(--red-font) !important;
+}
+
+.red-border p {
+  color: var(--red-font) !important;
+}
+
+.filter-sidebar:before,
+.month-sidebar:before,
+.confirm-sidebar:before,
+.sale-sidebar:before {
+  position: fixed;
+  content: "";
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.month-sidebar-card-content {
+  height: 100vh;
+}
+
+.month-sidebar-cancel-btn {
+  color: var(--blue-font);
+  border: 1px solid var(--blue-font);
+  margin-bottom: 0 !important;
+  margin: 0.875rem auto !important;
+}
+
+.filter-side-bar-cancel-btn {
+  color: var(--blue-font);
+  border: 1px solid var(--blue-font);
+  margin-bottom: 0 !important;
+  margin: 0.625rem auto !important;
+}
+
+.staff-sidebar .sidebar-card-main {
+  height: 81vh;
+}
+
+.confirm-sidebar .sidebar-card-main {
+  height: 70vh;
+}
+
+.staff-sidebar,
+.service-sidebar {
+  z-index: 130;
+}
+
+.select-service {
+  margin-left: 2rem;
+}
+
+:deep(.v-table .v-table__wrapper > table > tbody > tr td:last-child),
+:deep(.v-table .v-table__wrapper > table > thead > tr th:last-child),
+:deep(.v-table .v-table__wrapper > table > tbody > tr td:nth-last-child(2)),
+:deep(.v-table .v-table__wrapper > table > thead > tr th:nth-last-child(2)) {
+  display: none;
+}
+
+:deep(.v-data-table-header__content) {
+  font-size: var(--font-size-medium);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+:deep(.v-btn--icon.v-btn--size-default) {
+  font-size: var(--font-size-medium);
+}
+
+.eye-icon {
+  color: var(--link-text-color);
+}
+
+.no-show .sidebar-header,
+.no-show .sidebar-header:before {
+  background: #a8a5a5;
+}
+
+.table-card :deep(.v-input) {
+  width: 28rem;
+  border: 1px solid #ababab;
+  border-radius: 10rem;
+  height: 3.5rem;
+}
+
+.table-card {
+  box-shadow: none;
+  background-color: var(--card-background-color);
+  border-bottom-right-radius: 1rem;
+  border-bottom-left-radius: 1rem;
+}
+
+:deep(.v-data-table-footer) {
+  border-bottom-right-radius: 1rem !important;
+  border-bottom-left-radius: 1rem !important;
+}
+
+.table-card :deep(.v-label) {
+  top: 0.8rem;
+  font-size: 1.2rem !important;
+}
+
+.table-card :deep(.v-input__append > .v-icon) {
+  font-size: 2rem;
+}
+
+.table-card :deep(.v-text-field .v-field--single-line input) {
+  min-height: 3.5rem;
+  height: 3.5rem;
+}
+
+.table-card :deep(.v-input__append) {
+  margin-right: 1rem;
+  margin-top: -0.9rem;
+}
+
+.table-card :deep(.v-field--variant-filled .v-field__overlay) {
+  background-color: transparent;
+}
+
+.table-card :deep(.v-field__outline) {
+  width: 0;
+}
+
+.filter-btns {
+  position: absolute;
+  left: 32rem;
+  z-index: 110;
+  top: 0.5rem;
+  display: flex;
+  gap: 10px;
+}
+
+:deep(.v-data-table .v-table__wrapper > table > thead > tr > th) {
+  font-weight: bold;
+  white-space: nowrap;
+  z-index: 999999 !important;
+}
+
+:deep(.v-data-table .v-table__wrapper > table > tbody > tr > td) {
+  font-size: var(--font-size-x-medium);
+  padding: 1.5rem 1rem;
+  color: var(--black-text-color);
+  font-weight: var(--font-weight-normal);
+  text-transform: capitalize;
+}
+
+.image-text-container {
+  display: flex;
+  align-items: center;
+}
+
+.v-data-table {
+  border-top: 1px solid var(--border-color);
+  border-radius: 0;
+}
+
+@media (max-width: 950px) {
+  .appointment {
+    height: auto !important;
+    flex: 1;
+    height: auto !important;
+    max-height: none !important;
+  }
+
+  .table-card :deep(.v-input) {
+    width: 100%;
+  }
+
+  .v-card-container {
+    flex: 1;
+    position: relative;
+    background-color: black;
+  }
+
+  .appointment {
+    margin: 0 !important;
+  }
+
+  .btn-border {
+    height: 30px;
+  }
+
+  .table-card {
+    border-radius: 0px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .none {
+    display: none;
+  }
+
+  .appointment {
+    box-shadow: none;
+  }
+
+  .filter-btns {
+    left: 1.5rem;
+    top: 5.5rem;
+  }
+
+  .filter-btns .btn-border span {
+    display: none;
+  }
+
+  :deep(.v-data-table .v-table__wrapper > table > tbody > tr > td),
+  :deep(.v-data-table .v-table__wrapper > table > thead > tr > th) {
+    font-size: 1rem;
+  }
+
+  .filter-sidebar .sidebar-card-main {
+    height: 82vh;
+  }
+
+  .filter-sidebar .select-service-btn-container {
+    bottom: 5rem;
+  }
+
+  .filter-sidebar .select-service-btn-container .btn-border,
+  .month-sidebar .select-service-btn-container .btn-border {
+    margin: 0 !important;
+  }
+
+  .confirm-sidebar .sidebar-card-main {
+    height: 61vh;
+  }
+
+  .complete-sidebar .sidebar-card-main,
+  .no-show .sidebar-card-main {
+    height: 54vh;
+  }
+
+  .appointment-cancel .sidebar-card-main {
+    height: 56vh;
+  }
+
+  .appointment-cancel .select-service-btn-container {
+    bottom: 0px;
+  }
+
+  :deep(.v-data-table-footer) {
+    justify-content: center;
+    position: absolute !important;
+    bottom: 0 !important;
+    display: flex;
+    height: 115px;
+    width: 100%;
+  }
+}
+
+:deep(.v-data-table-footer__items-per-page > span) {
+  font-size: 16px;
+  text-transform: capitalize;
+}
+
+:deep(.v-data-table-footer__info > div) {
+  font-size: 16px;
+}
+
+@media (max-width:600px) {
+  :deep(.v-data-table-footer) {
+    height: auto;
+  }
+}

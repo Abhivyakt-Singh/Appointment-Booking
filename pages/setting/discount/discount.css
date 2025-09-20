@@ -1,0 +1,90 @@
+.side-bar-container {
+  height: 100vh;
+  overflow: hidden;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 35rem;
+  z-index: 120;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 0.8rem 1rem;
+  cursor: pointer;
+}
+
+.sidebar-card-main {
+  height: 100vh;
+  overflow-y: scroll;
+  padding: 0 2rem;
+}
+
+.sidebar-card-content {
+  padding: 1rem 0;
+}
+
+.select-service-btn-container {
+  background-color: #fff;
+  border-top: 0.1rem solid #002478;
+  position: sticky;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  padding: 0.8rem 1.2rem;
+  z-index: 111;
+}
+
+.side-bar-container:before {
+  position: fixed;
+  content: "";
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.card-title-text {
+  color: #002478;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.select-service-btn {
+  color: #fff;
+  width: 100%;
+}
+
+.text-btn {
+  width: 3rem;
+  font-size: 1.8rem;
+  height: 4.3rem;
+  text-align: center;
+  line-height: 4.4rem;
+  border: 1px solid #ababab;
+  border-left: 0;
+}
+
+.percentage :deep(.v-field__outline__end) {
+  border-right: 0;
+}
+
+.discount-table {
+  height: 61vh !important;
+}
+
+@media (max-width: 950px) {
+  .side-bar-container {
+    width: 100%;
+  }
+
+  .text-btn {
+    height: 3.85rem;
+    line-height: 3.85rem;
+    font-size: 1.4rem;
+  }
+}

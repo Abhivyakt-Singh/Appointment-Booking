@@ -1,0 +1,70 @@
+.hide-mobile {
+  visibility: hidden;
+}
+
+.text-btn {
+  background: #0024784d;
+  width: 4rem;
+  font-size: 1.8rem;
+  height: 4.8rem;
+  text-align: center;
+  line-height: 4.4rem;
+}
+
+:deep(.v-switch .v-label) {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.borderd-btn {
+  border: 2px solid var(--blue-font);
+  color: var(--blue-font);
+  border-radius: 0.625rem;
+  padding: 0.5rem;
+  width: 127px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+:deep(.v-radio-group .v-selection-control .v-label) {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+@media (max-width: 950px) {
+  .hide-mobile {
+    display: none;
+  }
+
+  .header-container {
+    position: fixed;
+  }
+
+  .card-container {
+    margin-top: 4rem;
+    height: calc(100vh - 9rem) !important;
+  }
+
+  .flex-grow-1 {
+    width: 100%;
+  }
+
+  .text-btn {
+    height: 4rem;
+    line-height: 4rem;
+  }
+
+  .switch {
+    align-items: start;
+  }
+
+  .w-50 {
+    width: 100% !important;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+}

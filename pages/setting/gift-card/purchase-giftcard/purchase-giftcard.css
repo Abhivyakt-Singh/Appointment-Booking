@@ -1,0 +1,179 @@
+.package-detail {
+    box-shadow: none;
+    margin: 0;
+    padding: 0;
+}
+
+.box-icon {
+    right: 1px;
+    width: 133px;
+}
+
+.package-member {
+    border-radius: 0.625rem;
+    box-shadow: var(--shadow);
+    margin: 1rem;
+    padding: 1rem;
+}
+
+.v-slide-group__content {
+    justify-content: center;
+}
+
+.status {
+    color: var(--green);
+    font-weight: bold;
+    text-align: center;
+}
+
+.tab {
+    margin-top: 0;
+    border-top: 0;
+}
+
+.service>.v-card {
+    box-shadow: none;
+}
+
+.table-container {
+    height: 29rem;
+}
+
+.service_btn {
+    color: var(--blue-font);
+    text-transform: capitalize;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    font-size: var(--font-size-small) !important;
+    font-weight: var(--font-weight-bold);
+}
+
+.service_btn .v-icon {
+    color: var(--blue-font);
+    font-size: var(--font-size-small);
+}
+
+.history-table tr td:last-child {
+    color: var(--blue-font);
+    font-weight: bold;
+    font-size: var(--font-size-xxx-small);
+}
+
+.side-bar-container {
+    height: 100vh;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 35rem;
+    z-index: 120;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem .8rem 1rem;
+    cursor: pointer;
+}
+
+.sidebar-card-main {
+    height: 85vh;
+    overflow-y: scroll;
+    padding: 0 2rem;
+}
+
+.sidebar-card-content {
+    padding: 1rem 0;
+}
+
+.select-service-btn-container {
+    background-color: #fff;
+    border-top: 0.1rem solid #002478;
+    position: sticky;
+    bottom: 0;
+    right: 0;
+    display: flex;
+    padding: 0.8rem 1.2rem;
+    z-index: 111;
+}
+
+.side-bar-container:before {
+    position: fixed;
+    content: '';
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+.select-service-btn-container {
+    background-color: #fff;
+    border-top: 0.1rem solid var(--blue-font);
+    bottom: 0.8rem;
+    display: flex;
+    left: 0;
+    padding: 0.8rem 1.2rem;
+    position: sticky;
+    right: 0;
+    z-index: 111;
+}
+
+.select-service-btn {
+    flex: 1;
+    color: #fff;
+}
+
+.v-tab.v-tab {
+    color: var(--font-color);
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.v-tab--selected {
+    color: var(--blue-font) !important;
+}
+
+.history-table {
+    font-size: 1.2rem;
+}
+
+@media(max-width:950px) {
+    .package-detail div {
+        width: 50% !important;
+    }
+
+    .history-table {
+        font-size: 1rem;
+    }
+
+    .table-inner {
+        height: 49vh;
+    }
+
+    .side-bar-container {
+        position: fixed;
+        width: 100%;
+    }
+
+    .sidebar-card-main {
+        height: 82vh;
+    }
+
+    .status {
+        font-size: var(--font-size-small);
+    }
+
+    .table-container {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .m-pb-purchase {
+        padding-bottom: 6rem !important;
+    }
+}

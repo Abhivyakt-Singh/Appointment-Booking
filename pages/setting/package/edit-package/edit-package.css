@@ -1,0 +1,58 @@
+.hide {
+    visibility: hidden;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.v-list {
+    border-radius: 10px;
+    padding: 1rem;
+    border: 1px solid var(--grey);
+}
+
+.save-btn {
+    background-color: var(--blue-font);
+    position: fixed;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    display: none;
+
+}
+
+.save-btn .btn-contained-text {
+    color: var(--white);
+}
+
+.hide-desktop {
+    display: none;
+}
+
+@media (max-width:950px) {
+    .save-btn {
+        display: block;
+    }
+
+    .hide {
+        display: none;
+    }
+
+    .v-card {
+        margin: 1rem !important;
+    }
+
+    .hide-desktop {
+        display: block;
+        width: 20rem;
+        margin: auto;
+    }
+
+    .main {
+        overflow: scroll;
+        padding-bottom: 3rem;
+    }
+}

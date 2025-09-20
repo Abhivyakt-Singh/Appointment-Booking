@@ -1,0 +1,82 @@
+.package-detail {
+  box-shadow: none;
+  margin: 0;
+  padding: 0;
+}
+
+.package-member {
+  box-shadow: var(--shadow);
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 0.625rem;
+}
+
+.box-icon {
+  right: 1px;
+  width: 133px;
+}
+
+.top {
+  padding: 0.625rem 1rem;
+}
+
+.condition-text {
+  color: #0062FF;
+  font-size: 1.125rem;
+  font-weight: 500;
+  padding: 0.2rem 0.6rem;
+  text-decoration-line: underline;
+  cursor: pointer;
+}
+
+.side-bar-container {
+  height: 100vh;
+  width: 40rem;
+  position: absolute;
+  right: 0;
+  top: 0;
+  overflow: hidden;
+  z-index: 111111111;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+}
+
+.sidebar-card-content {
+  padding: 1rem 0;
+  height: 100vh;
+}
+
+.sidebar-card-main {
+  height: 80vh;
+  overflow-y: scroll;
+  padding: 0 2rem;
+  margin-top: 3rem;
+  font-size: 1.3rem;
+}
+
+.side-bar-container:before {
+  position: fixed;
+  content: "";
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+@media (max-width: 950px) {
+  .card-title-text {
+    font-size: var(--font-size-large) !important;
+  }
+
+  .side-bar-container {
+    width: 100% !important;
+  }
+}

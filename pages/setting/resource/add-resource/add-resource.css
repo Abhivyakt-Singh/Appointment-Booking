@@ -1,0 +1,56 @@
+.header-btn-container .btn-border {
+  display: none;
+}
+
+.header-btn-container .btn-containined {
+  width: 25rem;
+}
+
+.selected-services-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.selected-services-container h5,
+.title {
+  font-size: 1.4rem;
+}
+
+.edit-btn {
+  border: 0.1rem solid #002478;
+  padding: 0.5rem 1rem;
+  border-radius: 0.4rem;
+  color: #002478;
+  cursor: pointer;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  column-gap: 0.2rem;
+}
+
+.search-service {
+  margin-top: 1.4rem;
+  border-radius: 5rem;
+  padding: 0 1.5rem;
+  border: 0.1rem solid #566a7f;
+  display: flex;
+  align-items: center;
+}
+
+.search-service input {
+  padding: 0.8rem 1rem;
+  flex: 1;
+  outline: none;
+  border: none;
+}
+
+.Edit-btn {
+  font-size: 1rem;
+}
+
+@media (max-width: 950px) {
+  .card-container {
+    height: 83vh;
+  }
+}

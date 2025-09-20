@@ -1,0 +1,452 @@
+.business-hour {
+  background-color: var(--blue-font);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 0.313rem;
+  width: 19.75rem;
+  padding: 3rem 1rem;
+}
+
+.container-main {
+  padding: 0 1rem 1rem 1rem;
+  max-height: 90vh;
+  overflow: auto;
+  margin-top: 2rem;
+}
+
+.date-slot {
+  display: flex;
+  justify-content: space-between;
+}
+
+.time {
+  flex: 1;
+  display: flex;
+}
+
+.time .width {
+  color: var(--blue-font);
+  font-weight: 500;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.blank {
+  width: 19.75rem;
+}
+
+.business-shifts {
+  margin-top: 1rem;
+  column-gap: 0.2rem;
+}
+
+.business-shifts,
+.shift-slot {
+  display: flex;
+}
+
+.shift-slot {
+  display: flex;
+  flex: 1;
+  column-gap: 0.2rem;
+}
+
+.width {
+  width: 100%;
+  position: relative;
+}
+
+.shift {
+  background-color: var(--blue-font);
+  color: var(--white);
+  border-radius: 5px;
+  padding: 1rem;
+}
+
+.sticky-item {
+  position: sticky;
+  top: 0;
+  z-index: 103;
+  background-color: var(--white);
+  padding-top: 1rem;
+}
+
+.working-shift .business-hour {
+  background-color: var(--white);
+  color: var(--font-color);
+  border: 1px solid var(--font-color);
+}
+
+.working-shift .shift {
+  color: var(--font-color);
+  background-color: #c8ffc3;
+  border: 1px solid var(--font-color);
+}
+
+.header-container {
+  border-bottom: 0.1rem solid #566a7fc7;
+  left: 0;
+  padding: 1.1rem 2rem;
+  position: sticky;
+  right: 0;
+  top: 0;
+}
+
+.working-hour-header {
+  max-width: 104rem;
+  margin-left: auto;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.calendar-header-col {
+  flex: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.date-picker-container {
+  display: flex;
+  height: 3rem;
+  border: 0.1rem solid #071c4d;
+  justify-self: center;
+  border-radius: 0.3rem;
+  justify-content: center;
+}
+
+.date-picker-container .icon {
+  padding: 0.2rem 0.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.date-picker-container .icon i {
+  font-size: 1.6rem;
+}
+
+.date-picker-container .today {
+  border-right: 0.1rem solid #071c4d;
+  border-left: 0.1rem solid #071c4d;
+  max-width: 8rem;
+}
+
+.date-picker-container span {
+  font-size: 1rem;
+}
+
+.date-container {
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.date-picker-container .picker {
+  background-color: #071c4d !important;
+  color: #fff;
+}
+
+.status {
+  width: 5px;
+  height: 5px;
+  background-color: var(--green);
+  position: absolute;
+  right: 0px;
+  bottom: 0.7rem;
+  border-radius: 50%;
+}
+
+.vd-picker__input-icon__wrapper>span {
+  width: 1rem;
+}
+
+.map-maker {
+  color: var(--blue-font);
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+.letter {
+  width: 3.375rem;
+  height: 3.375rem;
+  border-radius: 50%;
+  background-color: #eef1f4;
+  font-size: 1.5rem;
+  font-weight: 500;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.right-side {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  column-gap: 3rem;
+}
+
+.time .width:last-child {
+  color: var(--red);
+}
+
+.side-bar-container {
+  height: 100vh;
+  overflow: hidden;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 35rem;
+  z-index: 104;
+}
+
+.side-bar-container:before {
+  position: fixed;
+  content: "";
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.sidebar-header {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem 1rem 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--font-color);
+}
+
+.sidebar-card-main {
+  height: 84vh;
+  overflow-y: scroll;
+}
+
+.card-title-text {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--blue-font);
+}
+
+.d-flex .v-selection-control {
+  flex: 0;
+}
+
+.radio {
+  border-bottom: 1px solid var(--font-color);
+  padding-bottom: 1rem;
+}
+
+.business-table {
+  padding: 1rem;
+  border-bottom: 1px solid var(--font-color);
+  margin-bottom: 1.6rem;
+}
+
+.business-table tr {
+  border: 1px solid var(--font-color);
+}
+
+.business-table tr td {
+  padding: 0 4px !important;
+  vertical-align: middle;
+}
+
+.v-selection-control .v-label {
+  word-break: normal;
+}
+
+.business-table .v-btn {
+  padding: 0 0.3rem;
+  border: 1px solid var(--blue-font);
+  color: var(--blue-font);
+}
+
+.business-table tr td:first-child {
+  width: 6.25rem;
+  text-align: center;
+}
+
+.business-table tr td:nth-child(4) {
+  width: 4rem;
+}
+
+.select-service-btn-container {
+  border-top: 0.1rem solid var(--blue-font);
+  bottom: 0;
+  display: flex;
+  padding: 0.8rem 1.2rem;
+  position: sticky;
+  right: 0;
+  z-index: 111;
+}
+
+.select-service-btn {
+  flex: 1;
+  color: var(--white);
+  font-size: 1rem;
+}
+
+.card-container {
+  height: 90vh;
+}
+
+.v-field__input {
+  padding: 0 0.4rem;
+  font-size: 1rem;
+}
+
+.after-save {
+  display: block;
+}
+
+.after-save .select-service-btn {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.update_card {
+  text-align: center;
+  padding: 0 4rem;
+}
+
+.update_card h1 {
+  font-size: 2rem;
+  color: var(--blue-font);
+  margin-bottom: 4rem;
+}
+
+.update_card small {
+  font-size: 1rem;
+}
+
+.update_card p {
+  font-size: 1.2rem;
+  margin-bottom: 4rem;
+}
+
+.update_card.sidebar-card-main {
+  height: 78vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cancel_btn {
+  color: var(--blue-font);
+  border: 1px solid var(--blue-font);
+}
+
+.v-field__input {
+  padding: 0 0.2rem;
+  font-size: 11px;
+}
+
+.clock_image {
+  margin-bottom: 4rem;
+}
+
+.after-edit .update_card.sidebar-card-main {
+  height: 92vh;
+}
+
+.no-shift {
+  background-color: transparent !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.no-shift .text-right {
+  position: absolute;
+  right: 0.9rem;
+  top: 0.9rem;
+}
+
+.bold {
+  font-weight: 600;
+  color: var(--blue-font);
+}
+
+.v-icon--size-default {
+  font-size: 2rem;
+}
+
+.no-wrap :deep(.v-selection-control .v-label) {
+  white-space: nowrap;
+}
+
+.rounded {
+  border-radius: 0.625rem !important;
+}
+
+.error-msg {
+  color: var(--red-font);
+}
+
+.active :deep(.v-field--variant-outlined .v-field__outline__start),
+.active :deep(.v-field--variant-outlined .v-field__outline__notch::before),
+.active :deep(.v-field--variant-outlined .v-field__outline__notch::after),
+.active :deep(.v-field--variant-outlined .v-field__outline__end) {
+  border-color: var(--red-font);
+}
+
+:deep(.v-select .v-field .v-field__input) {
+  padding: 1.5rem 0 1.5rem 0.3rem;
+}
+
+:deep(.v-select .v-field.v-field--appended) {
+  padding-right: 0;
+}
+
+.select-input {
+  width: 7rem;
+}
+
+:deep(.v-field__append-inner) {
+  width: 2rem;
+}
+
+:deep(.v-select .v-field .v-field__append-inner > .v-icon) {
+  margin: 0;
+}
+
+:deep(.v-select__selection-text) {
+  font-size: 1rem;
+}
+
+:deep(.v-table.edit-table .v-table__wrapper > table > tbody > tr:not(:last-child) > td) {
+  border-bottom: 0;
+}
+
+.after-edit {
+  width: 100%;
+}
+
+.after-edit .after-save {
+  width: 50%;
+  margin: auto;
+  border-top: 0;
+  display: flex;
+  column-gap: 1rem;
+}
+
+.working-hour {
+  max-width: 100%;
+}
+
+.working-hour .card-main {
+  max-width: 100%;
+}

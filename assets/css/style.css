@@ -1,0 +1,190 @@
+.v-input__details {
+  display: none !important;
+}
+
+.v-input__control {
+  width: 100% !important;
+}
+
+.v-table__wrapper {
+  overflow: scroll;
+}
+
+.v-input--density-default {
+  flex: 1 !important;
+}
+
+.v-input--density-comfortable {
+  flex: 1 !important;
+}
+
+a:-webkit-any-link {
+  text-decoration: none !important;
+}
+
+.ai-c {
+  align-items: center;
+}
+
+.col-g1 {
+  column-gap: 1rem;
+}
+
+.col-g2 {
+  column-gap: 2rem;
+}
+
+.pb-5 {
+  padding-bottom: 3rem !important;
+}
+
+.col-g5 {
+  column-gap: 4rem;
+}
+
+.skeleton {
+  animation: skeleton-loading 1s linear infinite alternate;
+}
+
+.skeleton-round {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 100rem;
+}
+
+.date-picker-input {
+  height: 4.5rem;
+  border: 0.1rem solid #e2e2ea;
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.date-picker-text {
+  color: #566a7f;
+  font-size: 1.2rem;
+}
+
+.-round-indicator {
+  background-color: #e9efff;
+  border-radius: 4rem;
+  width: 2.8rem;
+  height: 2.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.-round--text {
+  color: #587bce;
+  font-size: 1.4rem;
+}
+
+.-round-indicator-text {
+  color: var(--primary-color);
+  font-size: var(--font-size-small);
+}
+
+.card-title-text {
+  display: flex;
+  align-items: center;
+  column-gap: 0.5rem;
+  font-size: 1.6rem;
+}
+
+.flex-1 {
+  flex: 1 !important;
+}
+
+.row-center-sb {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+}
+
+.sidebar_card::before {
+  position: fixed;
+  content: "";
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.capitalize-first {
+  text-transform: capitalize;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.sidebar__bg_::before {
+  position: fixed;
+  content: "";
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.v-field-label {
+  font-size: 1.2rem !important;
+  color: #444053;
+}
+
+@media (max-width: 950px) {
+  .date-picker-input {
+    height: 4rem;
+    width: 100% !important;
+  }
+
+  .fab-icon {
+    bottom: 7rem !important;
+    right: 2rem !important;
+  }
+
+  .fab-icon-wtht-nav {
+    bottom: 4rem !important;
+    right: 2rem !important;
+  }
+
+  .-round-indicator {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+
+  .-round-indicator-text {
+    font-size: var(--font-size-x-small);
+  }
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-color: hsl(200, 20%, 80%);
+  }
+
+  100% {
+    background-color: hsl(200, 20%, 95%);
+  }
+}
+
+.skeleton-text {
+  margin: 1rem 0;
+  height: 4rem;
+  border-radius: 0.25rem;
+}
+
+.mh1 {
+  margin: 1rem;
+}
+
+.h8 {
+  height: 8rem;
+}

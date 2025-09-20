@@ -1,0 +1,145 @@
+.reward,
+:deep(.v-checkbox .v-selection-control .v-label) {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: var(--font-color);
+    opacity: 1;
+}
+
+.input-width {
+    width: 15rem;
+}
+
+:deep(.v-slide-group__content) {
+    justify-content: center;
+}
+
+:deep(.v-list-item-title) {
+    padding: 0.5rem;
+    font-size: 1.2rem;
+}
+
+:deep(.v-slide-group__content .v-btn__content) {
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    color: var(--font-color);
+}
+
+:deep(.v-slide-group-item--active .v-btn__content) {
+    color: var(--blue-font);
+}
+
+:deep(.v-tab--selected .v-tab__slider) {
+    color: var(--blue-font);
+}
+
+:deep(.v-tab__slider) {
+    bottom: 8px;
+}
+
+.blue-font {
+    color: var(--blue-font);
+}
+
+.v-table {
+    background: transparent;
+}
+
+:deep(.v-radio.v-selection-control--inline .v-label) {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.v-selection-control--inline {
+    margin: 0 1rem;
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+.input-wrap {
+    width: 13rem;
+}
+
+:deep(.v-selection-control__input > .v-icon) {
+    font-size: 2rem;
+}
+
+.card-container {
+    height: 86vh;
+}
+
+.earn-input {
+    display: flex;
+    align-items: center;
+}
+
+.exp-time {
+    display: flex;
+}
+
+@media(max-width:950px) {
+    .reward {
+        flex-direction: column;
+        font-size: 1rem;
+    }
+
+    :deep(.v-slide-group__content .v-btn__content) {
+        text-transform: capitalize;
+        font-size: 1rem;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    .radio-group {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .radio {
+        margin-bottom: 1rem;
+    }
+
+    .select_wrapper {
+        width: 100% !important;
+    }
+
+    .v-table__wrapper table tr td:nth-child(3) {
+        width: 40%
+    }
+
+    .v-table__wrapper table tr td:nth-child(4) {
+        width: 10%
+    }
+
+    .input-wrap {
+        width: 11.4rem;
+        margin-right: 1rem;
+    }
+
+    .wrapper {
+        margin-top: 1rem;
+        width: 100%;
+        justify-content: flex-end;
+        padding-right: 1rem;
+    }
+
+    .exp-time {
+        display: block;
+    }
+}
+
+@media(max-width:600px) {
+    .earn-input {
+        width: 100%;
+        display: block;
+        align-items: center;
+    }
+
+    .mob-field {
+        margin-bottom: 20px;
+    }
+}

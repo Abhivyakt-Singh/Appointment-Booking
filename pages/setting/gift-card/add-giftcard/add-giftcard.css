@@ -1,0 +1,110 @@
+@import url('https://cdn.materialdesignicons.com/5.9.55/css/materialdesignicons.min.css');
+
+.hide-mobile {
+  visibility: hidden;
+}
+
+.selected-card {
+  background-color: #fff;
+  display: grid;
+  grid-template-columns: 4fr 1.5fr 1fr;
+  border-radius: 0.625rem;
+  border: 1px solid #E2E2EA;
+  margin-bottom: 2rem;
+  padding: 1rem;
+}
+
+.text-end {
+  text-align: end;
+}
+
+.selected {
+  border: 2px solid blue;
+  padding: 2px;
+  border-radius: 2.625rem;
+}
+
+.selected::before {
+  content: "";
+  display: inline-block;
+  font-family: "Material Design Icons";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin-right: 8px;
+}
+
+.selected::before {
+  content: "\f12c";
+}
+
+.info-left {
+  cursor: default !important;
+}
+
+:deep(.v-radio-group .v-selection-control .v-label),
+:deep(.v-switch .v-label) {
+  font-size: var(--font-size-medium) !important;
+  font-weight: var(--font-weight-medium) !important;
+}
+
+.mt-2 {
+  margin-top: 2rem;
+}
+
+.d-none {
+  display: none;
+}
+
+.selected-servicecard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem.0.5rem;
+}
+
+.input-card {
+  box-shadow: var(--shadow) !important;
+}
+
+.v-btn--variant-elevated {
+  box-shadow: none !important;
+}
+
+@media(max-width:950px) {
+  .hide-mobile {
+    display: none;
+  }
+
+  .input-container {
+    row-gap: 0;
+  }
+
+  .input-container {
+    align-items: start;
+  }
+
+  .valid_service h2 {
+    font-size: 1.2rem;
+  }
+
+  :deep(.v-radio-group .v-selection-control .v-label),
+  :deep(.v-switch .v-label) {
+    font-size: var(--font-size-small) !important;
+  }
+
+  .m-none {
+    display: none;
+  }
+
+  .d-none {
+    display: block !important;
+  }
+
+  .info-left p {
+    width: 100% !important;
+  }
+}

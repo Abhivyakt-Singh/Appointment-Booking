@@ -1,0 +1,59 @@
+.business-table thead {
+    background-color: #FAFAFF;
+    border: 1px solid #566A7F;
+    border-radius: 0.8rem;
+}
+
+.business-table tbody tr {
+    margin-bottom: 1rem;
+}
+
+.business-table table {
+    border-spacing: 0.5rem;
+}
+
+.input__label {
+    color: var(--blue-font);
+}
+
+.blue-text {
+    color: var(--blue-font);
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+v-lable {
+    opacity: 1;
+}
+
+.switch-container {
+    margin-top: 2rem;
+    margin-left: 1rem;
+}
+
+.switch-container p {
+    font-size: 1.1rem;
+    color: var(--font-color);
+    margin-bottom: 1rem;
+    margin-left: 5rem;
+    text-align: left;
+    margin-top: -1rem;
+}
+
+.v-card {
+    box-shadow: var(--shadow);
+    border-radius: 0.625rem;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.v-btn {
+    color: var(--blue-font);
+    border: 1px solid var(--blue-font);
+    font-weight: 600;
+}
+
+:deep(.v-switch .v-label) {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
